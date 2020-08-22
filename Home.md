@@ -53,9 +53,3 @@
 * OSCP notes: <br>https://hackanythingfor.blogspot.com/2020/08/oscp-personal-notes.html?m=1
 
 * InfoSec Write-ups: <br>https://medium.com/bugbountywriteup
-
-.<br>
-.<br>
-.<br>
-.<br>
-*All the resources/links above are collected from 'RESOURCES' in our Discord Server; credits to the ones who shared them as well as to the ones who created them.*
